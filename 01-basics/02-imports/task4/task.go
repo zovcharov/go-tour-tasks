@@ -1,7 +1,10 @@
 package task4
 
+import (
+	"fmt"
+)
+
 // FormatUser возвращает строку вида "Alice (30)".
 func FormatUser(name string, age int) string {
-	// TODO: используйте fmt.Sprintf
-	return ""
+	return fmt.Sprintf("%s (%d)", name, age)
 }

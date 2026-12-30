@@ -3,5 +3,5 @@ package task1
 // Hello возвращает приветствие "Hello, world!".
 func Hello() string {
 	// TODO: реализуйте функцию
-	return ""
+	return "Hello, world!"
 }

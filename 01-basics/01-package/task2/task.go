@@ -4,5 +4,9 @@ package task2
 // Для пустого имени возвращает "Привет, мир!".
 func Greet(name string) string {
 	// TODO: реализуйте функцию
-	return ""
+	if len(name) == 0 {
+		return "Привет, мир!"
+	}
+
+	return "Привет, " + name + "!"
 }
